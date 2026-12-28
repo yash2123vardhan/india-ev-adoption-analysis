@@ -7,6 +7,8 @@ Based on the paper "Electric Vehicle Adoption among Young Indian Consumers" by
 Guncha Bhatia, Ishita Bhatia, Mudit Gupta, Sachin Saini and Yash Vardhan
 (Aryabhatta College, University of Delhi).
 
+All five authors contributed equally.
+
 ## Headline results (95 respondents)
 - 82% said they would or might buy an EV; 1 person already owned one.
 - Scarce charging stations was the most common main drawback (55%).
