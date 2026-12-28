@@ -28,6 +28,17 @@ python3 run_queries.py
 You can also run the SQL file yourself in SQLite 3.35+ (with math functions) or
 PostgreSQL: run Part 1 once, then any query in Part 2.
 
+## Graphs
+Draw graphs from the query results (saved as PNG files in `charts/`):
+
+```bash
+pip install -r requirements.txt
+python3 make_charts.py             # all three
+python3 make_charts.py intent      # would you buy an EV?
+python3 make_charts.py drawbacks   # main drawback
+python3 make_charts.py market      # EV share by vehicle segment
+```
+
 ## Limitations
 - Small convenience sample, mostly students, so it doesn't represent India.
 - Only published totals are available, not individual responses.
