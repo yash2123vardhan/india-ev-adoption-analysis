@@ -29,15 +29,30 @@ You can also run the SQL file yourself in SQLite 3.35+ (with math functions) or
 PostgreSQL: run Part 1 once, then any query in Part 2.
 
 ## Graphs
-Draw graphs from the query results (saved as PNG files in `charts/`):
+![Would you buy an EV?](charts/intent.png)
+
+![Open to an EV vs. owning one](charts/gap.png)
+
+![Main drawback](charts/drawbacks.png)
+
+![Price premium](charts/premium.png)
+
+![Market outlook](charts/outlook.png)
+
+![EV share by segment](charts/market.png)
+
+![Q9 and Q12 chart check](charts/scale_check.png)
+
+To draw them again (saved in `charts/`):
 
 ```bash
 pip install -r requirements.txt
-python3 make_charts.py             # all three
-python3 make_charts.py intent      # would you buy an EV?
-python3 make_charts.py drawbacks   # main drawback
-python3 make_charts.py market      # EV share by vehicle segment
+python3 make_charts.py             # all graphs
+python3 make_charts.py drawbacks   # just one
 ```
+
+Names: `intent`, `gap`, `drawbacks`, `premium`, `outlook`, `market`, `scale_check`.
+Queries 1, 5, 6, 11 and 12 are checks or single figures, so they have no graph.
 
 ## Limitations
 - Small convenience sample, mostly students, so it doesn't represent India.
