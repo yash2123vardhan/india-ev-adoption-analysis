@@ -19,13 +19,14 @@ All five authors contributed equally.
 Wilson intervals, chi-square tests, and a check against the paper's figures.
 
 ## How to run
-Works in SQLite 3.35+ (with math functions) or PostgreSQL. Run Part 1 once, then
-any query in Part 2.
+With Python 3 and nothing else to install:
 
 ```bash
-sqlite3 ev.db
-sqlite> .read ev_adoption_queries.sql
+python3 run_queries.py
 ```
+
+You can also run the SQL file yourself in SQLite 3.35+ (with math functions) or
+PostgreSQL: run Part 1 once, then any query in Part 2.
 
 ## Limitations
 - Small convenience sample, mostly students, so it doesn't represent India.
