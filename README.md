@@ -1,2 +1,32 @@
-# india-ev-adoption-analysis
-SQL analysis of a 2019 survey on EV adoption in India
+# India EV adoption analysis
+
+SQL analysis of a 2019 online survey on electric vehicle (EV) adoption among young
+Indian consumers, compared with market figures up to 2026.
+
+Based on the paper "Electric Vehicle Adoption among Young Indian Consumers" by
+Guncha Bhatia, Ishita Bhatia, Mudit Gupta, Sachin Saini and Yash Vardhan
+(Aryabhatta College, University of Delhi).
+
+## Headline results (95 respondents)
+- 82% said they would or might buy an EV; 1 person already owned one.
+- Scarce charging stations was the most common main drawback (55%).
+- The median acceptable price premium was 15%.
+
+## What's inside
+`ev_adoption_queries.sql` builds the tables and runs 12 queries: shares with 95%
+Wilson intervals, chi-square tests, and a check against the paper's figures.
+
+## How to run
+Works in SQLite 3.35+ (with math functions) or PostgreSQL. Run Part 1 once, then
+any query in Part 2.
+
+```bash
+sqlite3 ev.db
+sqlite> .read ev_adoption_queries.sql
+```
+
+## Limitations
+- Small convenience sample, mostly students, so it doesn't represent India.
+- Only published totals are available, not individual responses.
+- The Q9 and Q12 chart percentages match the scale values themselves (query 9),
+  so don't read them as real answers.
